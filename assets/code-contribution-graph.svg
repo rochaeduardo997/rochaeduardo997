@@ -35,6 +35,7 @@ text{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
 <text x="643" y="78" class="m">set</text>
 <text x="703" y="78" class="m">out</text>
 <text x="778" y="78" class="m">nov</text>
+<text x="838" y="78" class="m">dez</text>
 <text x="46" y="118" class="d" text-anchor="end">seg</text>
 <text x="46" y="148" class="d" text-anchor="end">qua</text>
 <text x="46" y="178" class="d" text-anchor="end">sex</text>
@@ -403,8 +404,8 @@ text{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
 <text x="830.5" y="178" class="c" fill="#40c463" style="animation-delay:8.66s">1</text>
 <text x="830.5" y="193" class="c" fill="#9be9a8" style="animation-delay:8.66s">1</text>
 <text x="845.5" y="103" class="c" fill="#40c463" style="animation-delay:8.83s">1</text>
-<text x="845.5" y="118" class="z" style="animation-delay:8.83s">0</text>
-<text x="845.5" y="133" class="z" style="animation-delay:8.83s">0</text>
+<text x="845.5" y="118" class="c" fill="#9be9a8" style="animation-delay:8.83s">1</text>
+<text x="845.5" y="133" class="c" fill="#40c463" style="animation-delay:8.83s">1</text>
 <text x="845.5" y="148" class="z" style="animation-delay:8.83s">0</text>
 <text x="845.5" y="163" class="z" style="animation-delay:8.83s">0</text>
 <text x="845.5" y="178" class="z" style="animation-delay:8.83s">0</text>
@@ -421,7 +422,7 @@ text{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
   <text x="669" y="231"><tspan fill="#57606a">]</tspan></text>
   <text class="a" x="685" y="231" fill="#bc4c00">compilando...</text>
   <text class="b" x="685" y="231" fill="#1a7f37">✔ build ok</text>
-  <text x="22" y="257"><tspan fill="#1a7f37">✔</tspan><tspan fill="#24292f"> 3683 contribuições compiladas</tspan><tspan fill="#57606a"> · 0 erros · 0 warnings</tspan></text>
+  <text x="22" y="257"><tspan fill="#1a7f37">✔</tspan><tspan fill="#24292f"> 3716 contribuições compiladas</tspan><tspan fill="#57606a"> · 0 erros · 0 warnings</tspan></text>
   <rect class="cur" x="845" y="245" width="8" height="15" fill="#24292f"/>
 </g>
 </svg>
